@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">つかむ力には、上限がある</title>
+  <desc id="desc">摩擦円の模式図。真上から見たマシンを中心に、タイヤが出せる力の上限を円で表す。縦は前後（下がブレーキ）、横は左右（曲がる）。ブレーキだけ、曲がるだけの矢印は円のふちまで届き、ブレーキしながら曲がる斜めの矢印は縦横それぞれ控えめで円のふちに届く。強いブレーキと大きく曲がるを同時に求めた赤い矢印は円の外にはみ出し、滑ることを示す。</desc>
+
+  <!--
+    第11回 解説図（circle）「つかむ力には、上限がある」 1600 x 880
+    影・filter 不使用。数値は入れない。架空・無地の簡略マシン（上が前）。
+
+    ■ 幾何
+      中心 C=(560,490)、半径 r=230 → 円は x 330–790 / y 260–720
+      矢印は線＋三角形を別々に描き、三角形の頂点（先端）座標を直接指定する。
+      A ブレーキだけ   先端 (560,720)        … 円の最下点（距離230＝r）
+      B 曲がるだけ     先端 (790,490)        … 円の右端（距離230＝r）
+      C 両方控えめ     先端 (722.63,652.63)  … 45°方向 230×0.7071=162.63 → 距離230＝r
+                       縦成分 162.63・横成分 162.63 はいずれも r=230 より小さい（点線で投影）
+      D はみ出す       先端 (340,710)        … ベクトル(-220,+220) 距離311 ＞ r（円を出る点 397.37,652.63）
+      引き出し線「タイヤが出せる力の上限」終点 (397.37,327.37) … 中心から(-162.63,-162.63)＝円周上
+    ■ 色：線・文字 #191B1F、補助 #5A5D64、はみ出し（強調）#D4342A
+      赤い矢印には「はみ出すと滑る」の文言を併記し、色だけに頼らない。
+  -->
+
+  <rect x="0" y="0" width="1600" height="880" fill="#F6F5F2"/>
+
+  <!-- ============ 見出し ============ -->
+  <text x="88" y="88" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="42" font-weight="700" fill="#191B1F">つかむ力には、上限がある</text>
+  <line x1="88" y1="118" x2="248" y2="118" stroke="#D4342A" stroke-width="5"/>
+  <text x="88" y="158" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">真ん中のマシンを上から見た図です。縦は前後、横は左右の力を表します。</text>
+
+  <!-- ============ 軸 ============ -->
+  <line x1="560" y1="220" x2="560" y2="760" stroke="#5A5D64" stroke-width="2"/>
+  <line x1="290" y1="490" x2="830" y2="490" stroke="#5A5D64" stroke-width="2"/>
+  <text x="560" y="208" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64" text-anchor="middle">アクセル（進む）</text>
+  <text x="560" y="796" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="middle">ブレーキ（止まる）</text>
+  <text x="278" y="499" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="end">左に曲がる</text>
+  <text x="842" y="499" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F">右に曲がる</text>
+
+  <!-- ============ 摩擦円（タイヤが出せる力の上限） ============ -->
+  <circle cx="560" cy="490" r="230" fill="#FFFFFF" stroke="#191B1F" stroke-width="5"/>
+  <!-- 円の上で軸を描き直す（白い塗りで隠れるため） -->
+  <line x1="560" y1="262" x2="560" y2="718" stroke="#A9A6A0" stroke-width="2"/>
+  <line x1="332" y1="490" x2="788" y2="490" stroke="#A9A6A0" stroke-width="2"/>
+
+  <text x="455" y="384" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64" text-anchor="middle">この内側なら</text>
+  <text x="455" y="416" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64" text-anchor="middle">つかめる</text>
+
+  <!-- 円の引き出し線：終点は円周上 (397.37,327.37) -->
+  <text x="372" y="302" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F" text-anchor="end">タイヤが出せる力の上限</text>
+  <line x1="378" y1="308" x2="397.37" y2="327.37" stroke="#191B1F" stroke-width="2.5"/>
+  <circle cx="397.37" cy="327.37" r="5" fill="#191B1F"/>
+
+  <!-- ============ 中心のマシン（真上から・上が前・架空の簡略形） ============ -->
+  <g id="car" transform="translate(560,490)">
+    <rect x="-28" y="-54" width="56" height="7" rx="2" fill="#8F9299"/>
+    <rect x="-30" y="-40" width="12" height="20" rx="3" fill="#5A5D64"/>
+    <rect x="18"  y="-40" width="12" height="20" rx="3" fill="#5A5D64"/>
+    <rect x="-34" y="18"  width="14" height="24" rx="3" fill="#5A5D64"/>
+    <rect x="20"  y="18"  width="14" height="24" rx="3" fill="#5A5D64"/>
+    <path d="M -5,-48 L 5,-48 L 9,-12 L 16,-4 L 16,30 L 10,44 L -10,44 L -16,30 L -16,-4 L -9,-12 Z" fill="#B9B6AF"/>
+    <rect x="-22" y="46" width="44" height="8" rx="2" fill="#8F9299"/>
+    <ellipse cx="0" cy="-2" rx="5" ry="9" fill="#5A5D64"/>
+  </g>
+
+  <!-- ============ 矢印C の縦横成分（点線） ============ -->
+  <line x1="722.63" y1="652.63" x2="722.63" y2="490" stroke="#5A5D64" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="722.63" y1="652.63" x2="560" y2="652.63" stroke="#5A5D64" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- ============ 矢印（円の内側：インク） ============ -->
+  <!-- A ブレーキだけ：真下、先端 (560,720) -->
+  <line x1="560" y1="490" x2="560" y2="698" stroke="#191B1F" stroke-width="6"/>
+  <path d="M 560,720 L 549,696 L 571,696 Z" fill="#191B1F"/>
+  <!-- B 曲がるだけ：真横、先端 (790,490) -->
+  <line x1="560" y1="490" x2="768" y2="490" stroke="#191B1F" stroke-width="6"/>
+  <path d="M 790,490 L 766,479 L 766,501 Z" fill="#191B1F"/>
+  <!-- C ブレーキしながら曲がる：斜め45°、先端 (722.63,652.63) -->
+  <line x1="560" y1="490" x2="707.07" y2="637.07" stroke="#191B1F" stroke-width="6"/>
+  <path d="M 722.63,652.63 L 697.88,643.44 L 713.44,627.88 Z" fill="#191B1F"/>
+
+  <!-- ============ 矢印D（円の外へはみ出す：強調） ============ -->
+  <line x1="560" y1="490" x2="355.56" y2="694.44" stroke="#D4342A" stroke-width="6"/>
+  <path d="M 340,710 L 364.75,700.81 L 349.19,685.25 Z" fill="#D4342A"/>
+  <text x="326" y="746" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#D4342A" text-anchor="end">はみ出すと滑る</text>
+
+  <!-- 中心点 -->
+  <circle cx="560" cy="490" r="6" fill="#191B1F"/>
+
+  <!-- ============ 凡例（矢印の向きで対応させる） ============ -->
+  <rect x="990" y="240" width="522" height="470" rx="6" fill="#FFFFFF" stroke="#A9A6A0" stroke-width="2"/>
+
+  <!-- 1 ブレーキだけ（下向き） c=296 -->
+  <line x1="1044" y1="270" x2="1044" y2="302" stroke="#191B1F" stroke-width="5"/>
+  <path d="M 1044,314 L 1035,298 L 1053,298 Z" fill="#191B1F"/>
+  <text x="1094" y="288" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F">ブレーキだけ</text>
+  <text x="1094" y="322" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">下へ、円のふちまで使える</text>
+
+  <!-- 2 曲がるだけ（右向き） c=416 -->
+  <line x1="1022" y1="416" x2="1054" y2="416" stroke="#191B1F" stroke-width="5"/>
+  <path d="M 1066,416 L 1050,407 L 1050,425 Z" fill="#191B1F"/>
+  <text x="1094" y="408" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F">曲がるだけ</text>
+  <text x="1094" y="442" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">横へ、円のふちまで使える</text>
+
+  <!-- 3 ブレーキしながら曲がる（右下向き） c=536 -->
+  <line x1="1028" y1="520" x2="1050.10" y2="542.10" stroke="#191B1F" stroke-width="5"/>
+  <path d="M 1060,552 L 1042.33,547.05 L 1055.05,534.33 Z" fill="#191B1F"/>
+  <text x="1094" y="528" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F">ブレーキしながら曲がる</text>
+  <text x="1094" y="562" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">縦も横も、少しずつ控えめ</text>
+
+  <!-- 4 はみ出す（左下向き・強調） c=656 -->
+  <line x1="1060" y1="640" x2="1037.90" y2="662.10" stroke="#D4342A" stroke-width="5"/>
+  <path d="M 1028,672 L 1045.67,667.05 L 1032.95,654.33 Z" fill="#D4342A"/>
+  <text x="1094" y="648" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#D4342A">強くブレーキ＋大きく曲がる</text>
+  <text x="1094" y="682" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">円からはみ出して、滑る</text>
+
+  <!-- ============ フッタ ============ -->
+  <text x="88" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">F1のことば、あいうえお ／ 第11回「ぐ」　グリップ</text>
+  <text x="1512" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="15" font-weight="400" fill="#5A5D64" text-anchor="end">※ 架空の模式図です。力の大きさは単純にしてあります。</text>
+</svg>

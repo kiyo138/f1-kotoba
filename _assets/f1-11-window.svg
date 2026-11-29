@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">ちょうどいい温度で、いちばんつかむ</title>
+  <desc id="desc">タイヤの温度とグリップの関係を表した山型の模式図。横軸は温度で左が冷たく右が熱い、縦軸はグリップ。山の頂上付近の帯が、いちばんつかむ範囲（およそ30度の幅）。左の裾は冷たくてゴムが路面になじまない、右の裾は熱すぎてゴムが傷む。100度を超えるあたりが山の頂上。</desc>
+
+  <!--
+    第11回 解説図（window）「ちょうどいい温度で、いちばんつかむ」 1600 x 880
+    影・filter 不使用。目盛り数値は振らない（頂上の注記のみ）。
+
+    ■ 曲線（2本の3次ベジエ）
+      区間1 P0(230,650) P1(480,640) P2(640,300) P3(860,300)
+      区間2 P0(860,300) P1(1060,300) P2(1200,560) P3(1370,630)
+      頂上 (860,300)：P2–P3–P1' が水平に並ぶので接線は水平。
+    ■ 帯（いちばんつかむ範囲） x 780–940
+      区間1 t=0.875 で x=780.0, y=314.6 ／ 区間2 t≈0.139 で x=940.0, y≈313.8
+      帯の内側の曲線は clipPath で赤く描き直す。
+    ■ 引き出し線の終点（曲線上の点を t から計算）
+      左の裾 区間1 t=0.30 → (434.8, 570.0)
+      右の裾 区間2 t=0.65 → (1198.7, 506.0)
+    ■ 色：曲線・文字 #191B1F、補助 #5A5D64、帯と頂上の線 #D4342A
+      帯には文言「いちばんつかむ範囲」を併記し、色だけに頼らない。
+  -->
+
+  <defs>
+    <clipPath id="bandClip">
+      <rect x="780" y="280" width="160" height="440"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="880" fill="#F6F5F2"/>
+
+  <!-- ============ 見出し ============ -->
+  <text x="88" y="88" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="42" font-weight="700" fill="#191B1F">ちょうどいい温度で、いちばんつかむ</text>
+  <line x1="88" y1="118" x2="248" y2="118" stroke="#D4342A" stroke-width="5"/>
+  <text x="88" y="158" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">タイヤの温度と、路面をつかむ力の関係を表した模式図です。</text>
+
+  <!-- ============ いちばんつかむ範囲（帯） ============ -->
+  <rect x="780" y="280" width="160" height="440" fill="#D4342A" fill-opacity="0.12"/>
+  <line x1="780" y1="280" x2="780" y2="720" stroke="#D4342A" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="940" y1="280" x2="940" y2="720" stroke="#D4342A" stroke-width="2" stroke-dasharray="6 5"/>
+  <!-- 帯の幅を示すかぎ線 -->
+  <path d="M 780,290 L 780,280 L 940,280 L 940,290" fill="none" stroke="#D4342A" stroke-width="3"/>
+  <text x="860" y="232" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#D4342A" text-anchor="middle">いちばんつかむ範囲</text>
+  <text x="860" y="266" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64" text-anchor="middle">（およそ30度の幅）</text>
+
+  <!-- 頂上から横軸へ下ろす点線 -->
+  <line x1="860" y1="300" x2="860" y2="732" stroke="#5A5D64" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <!-- ============ 軸 ============ -->
+  <!-- 縦軸（グリップ）：先端 (200,220) -->
+  <line x1="200" y1="720" x2="200" y2="242" stroke="#191B1F" stroke-width="3"/>
+  <path d="M 200,220 L 191,244 L 209,244 Z" fill="#191B1F"/>
+  <text x="218" y="240" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F">グリップ（上ほど強い）</text>
+  <!-- 横軸（温度）：先端 (1420,720) -->
+  <line x1="200" y1="720" x2="1398" y2="720" stroke="#191B1F" stroke-width="3"/>
+  <path d="M 1420,720 L 1396,711 L 1396,729 Z" fill="#191B1F"/>
+
+  <text x="200" y="764" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F">冷たい</text>
+  <text x="1420" y="764" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F" text-anchor="end">熱い</text>
+  <text x="860" y="764" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64" text-anchor="middle">100度を超えるあたりが山の頂上</text>
+  <text x="810" y="804" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="middle">タイヤの温度</text>
+
+  <!-- ============ 曲線 ============ -->
+  <path id="curve" d="M 230,650 C 480,640 640,300 860,300 C 1060,300 1200,560 1370,630"
+        fill="none" stroke="#191B1F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 230,650 C 480,640 640,300 860,300 C 1060,300 1200,560 1370,630"
+        fill="none" stroke="#D4342A" stroke-width="8" stroke-linecap="round" clip-path="url(#bandClip)"/>
+  <circle cx="860" cy="300" r="7" fill="#D4342A"/>
+
+  <!-- ============ 左の裾：冷たい ============ -->
+  <text x="240" y="420" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F">冷たい</text>
+  <text x="240" y="454" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">ゴムが路面になじまない</text>
+  <line x1="380" y1="468" x2="434.8" y2="570.0" stroke="#191B1F" stroke-width="2.5"/>
+  <circle cx="434.8" cy="570.0" r="5" fill="#191B1F"/>
+
+  <!-- ============ 右の裾：熱すぎる ============ -->
+  <text x="1170" y="380" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F">熱すぎる</text>
+  <text x="1170" y="414" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">ゴムが傷む</text>
+  <line x1="1205" y1="424" x2="1198.7" y2="506.0" stroke="#191B1F" stroke-width="2.5"/>
+  <circle cx="1198.7" cy="506.0" r="5" fill="#191B1F"/>
+
+  <!-- ============ フッタ ============ -->
+  <text x="88" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">F1のことば、あいうえお ／ 第11回「ぐ」　グリップ</text>
+  <text x="1512" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="15" font-weight="400" fill="#5A5D64" text-anchor="end">※ 架空の模式図です。山の形や温度の幅はタイヤの種類などで変わります。</text>
+</svg>
