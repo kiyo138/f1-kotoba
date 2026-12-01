@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">前に何もない空気と、前のマシンの後ろの乱れた空気</title>
+  <desc id="desc">マシンを真上から見た比較図。上は前に何もなく、乱れのない空気がまっすぐ当たるクリーンエア。下は前のマシンの後ろに乱れた空気（後流）が広がり、後ろのマシンに当たるダーティーエア。</desc>
+  <!-- 影・filter 不使用。架空・無地のマシン（実在チームのカラーリングに似せない）。 -->
+  <defs>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#D4342A"/>
+    </marker>
+    <marker id="arrowRedS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#D4342A"/>
+    </marker>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#5A5D64"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="880" fill="#F6F5F2"/>
+  <text x="88" y="88" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="42" font-weight="700" fill="#191B1F">前に何もない空気と、前に車がいる空気</text>
+  <line x1="88" y1="118" x2="248" y2="118" stroke="#D4342A" stroke-width="5"/>
+  <text x="88" y="158" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">マシンを真上から見た図です。矢印は、マシンに当たる空気の流れを表します。</text>
+  <rect x="88" y="190" width="1424" height="614" rx="6" fill="#FFFFFF" stroke="#A9A6A0" stroke-width="2"/>
+  <line x1="88" y1="466" x2="1512" y2="466" stroke="#A9A6A0" stroke-width="2"/>
+  <text x="112" y="230" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#191B1F">前に何もない：クリーンエア</text>
+  <text x="112" y="258" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="20" font-weight="400" fill="#5A5D64">空気が乱れていないので、ウイングが力を出しやすい</text>
+  <line x1="1050" y1="322" x2="926" y2="322" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1050" y1="341" x2="926" y2="341" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1050" y1="360" x2="926" y2="360" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1050" y1="379" x2="926" y2="379" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1050" y1="398" x2="926" y2="398" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <g id="carA" transform="translate(760,360)">
+    <rect x="-140" y="-38" width="16" height="76" rx="2" fill="#343A7A"/>
+    <rect x="-124" y="-8" width="10" height="16" fill="#191B1F"/>
+    <rect x="-108" y="30" width="48" height="26" rx="5" fill="#191B1F"/>
+    <rect x="-108" y="-56" width="48" height="26" rx="5" fill="#191B1F"/>
+    <rect x="52" y="30" width="42" height="22" rx="5" fill="#191B1F"/>
+    <rect x="52" y="-52" width="42" height="22" rx="5" fill="#191B1F"/>
+    <path d="M -118,-17 L 40,-17 L 114,-6 L 114,6 L 40,17 L -118,17 Z" fill="#343A7A"/>
+    <rect x="-70" y="-30" width="96" height="60" rx="14" fill="#343A7A"/>
+    <rect x="-116" y="-3" width="226" height="6" fill="#DCC796"/>
+    <ellipse cx="-8" cy="0" rx="22" ry="11" fill="#191B1F"/>
+    <circle cx="-8" cy="0" r="8" fill="#F6F5F2"/>
+    <rect x="116" y="-46" width="14" height="92" rx="2" fill="#343A7A"/>
+  </g>
+  <text x="1090" y="342" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#191B1F">前に何もないので、</text>
+  <text x="1090" y="374" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#191B1F">乱れのない空気が</text>
+  <text x="1090" y="406" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#D4342A">そのまま当たる</text>
+  <text x="1496" y="236" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="20" font-weight="400" fill="#5A5D64" text-anchor="end">進行方向</text>
+  <line x1="1376" y1="250" x2="1496" y2="250" stroke="#D4342A" stroke-width="4" marker-end="url(#arrowRed)"/>
+  <text x="112" y="506" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#191B1F">前にマシンがいる：ダーティーエア</text>
+  <text x="112" y="534" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="20" font-weight="400" fill="#5A5D64">前のマシンが残した乱れた空気の中を走ることになる</text>
+  <line x1="1496" y1="654" x2="1342" y2="654" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1496" y1="672" x2="1342" y2="672" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1496" y1="690" x2="1342" y2="690" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1496" y1="708" x2="1342" y2="708" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <line x1="1496" y1="726" x2="1342" y2="726" stroke="#5A5D64" stroke-width="3.5" marker-end="url(#arrowGray)"/>
+  <path d="M 1040,656.0 L 1036,657.2 L 1032,658.3 L 1028,659.1 L 1024,659.5 L 1020,659.2 L 1016,658.4 L 1012,657.1 L 1008,655.6 L 1004,654.0 L 1000,652.7 L 996,651.8 L 992,651.6 L 988,652.1 L 984,653.3 L 980,655.0 L 976,657.0 L 972,658.9 L 968,660.4 L 964,661.2 L 960,661.2 L 956,660.4 L 952,658.7 L 948,656.6 L 944,654.2 L 940,652.1 L 936,650.5 L 932,649.8 L 928,650.0 L 924,651.3 L 920,653.4 L 916,656.0 L 912,658.7 L 908,661.0 L 904,662.6 L 900,663.2 L 896,662.6 L 892,660.8 L 888,658.3 L 884,655.2 L 880,652.2 L 876,649.8 L 872,648.2 L 868,648.0 L 864,649.0 L 860,651.2 L 856,654.3 L 852,657.7 L 848,661.0 L 844,663.5 L 840,664.9 L 836,664.8 L 832,663.3 L 828,660.5 L 824,657.0 L 820,653.1 L 816,649.7 L 812,647.2 L 808,646.1 L 804,646.6 L 800,648.6 L 796,651.9 L 792,656.0 L 788,660.2 L 784,663.7 L 780,666.1 L 776,666.9 L 772,665.9 L 768,663.3 L 764,659.4 L 760,654.8 L 756,650.4 L 752,646.8 L 748,644.6 L 744,644.3 L 740,645.8 L 736,649.1 L 732,653.5 L 728,658.5 L 724,663.1 L 720,666.7 L 716,668.5 L 712,668.4 L 708,666.2 L 704,662.3 L 700,657.3 L 696,652.0 L 692,647.3 L 688,643.9 L 684,642.4 L 680,643.1 L 676,645.9 L 672,650.5" fill="none" stroke="#D4342A" stroke-width="3.5" marker-end="url(#arrowRedS)"/>
+  <path d="M 1040,673.0 L 1036,674.2 L 1032,675.3 L 1028,676.1 L 1024,676.5 L 1020,676.2 L 1016,675.4 L 1012,674.1 L 1008,672.6 L 1004,671.0 L 1000,669.7 L 996,668.8 L 992,668.6 L 988,669.1 L 984,670.3 L 980,672.0 L 976,674.0 L 972,675.9 L 968,677.4 L 964,678.2 L 960,678.2 L 956,677.4 L 952,675.7 L 948,673.6 L 944,671.2 L 940,669.1 L 936,667.5 L 932,666.8 L 928,667.0 L 924,668.3 L 920,670.4 L 916,673.0 L 912,675.7 L 908,678.0 L 904,679.6 L 900,680.2 L 896,679.6 L 892,677.8 L 888,675.3 L 884,672.2 L 880,669.2 L 876,666.8 L 872,665.2 L 868,665.0 L 864,666.0 L 860,668.2 L 856,671.3 L 852,674.7 L 848,678.0 L 844,680.5 L 840,681.9 L 836,681.8 L 832,680.3 L 828,677.5 L 824,674.0 L 820,670.1 L 816,666.7 L 812,664.2 L 808,663.1 L 804,663.6 L 800,665.6 L 796,668.9 L 792,673.0 L 788,677.2 L 784,680.7 L 780,683.1 L 776,683.9 L 772,682.9 L 768,680.3 L 764,676.4 L 760,671.8 L 756,667.4 L 752,663.8 L 748,661.6 L 744,661.3 L 740,662.8 L 736,666.1 L 732,670.5 L 728,675.5 L 724,680.1 L 720,683.7 L 716,685.5 L 712,685.4 L 708,683.2 L 704,679.3 L 700,674.3 L 696,669.0 L 692,664.3 L 688,660.9 L 684,659.4 L 680,660.1 L 676,662.9 L 672,667.5" fill="none" stroke="#D4342A" stroke-width="3.5" marker-end="url(#arrowRedS)"/>
+  <path d="M 1040,690.0 L 1036,691.2 L 1032,692.3 L 1028,693.1 L 1024,693.5 L 1020,693.2 L 1016,692.4 L 1012,691.1 L 1008,689.6 L 1004,688.0 L 1000,686.7 L 996,685.8 L 992,685.6 L 988,686.1 L 984,687.3 L 980,689.0 L 976,691.0 L 972,692.9 L 968,694.4 L 964,695.2 L 960,695.2 L 956,694.4 L 952,692.7 L 948,690.6 L 944,688.2 L 940,686.1 L 936,684.5 L 932,683.8 L 928,684.0 L 924,685.3 L 920,687.4 L 916,690.0 L 912,692.7 L 908,695.0 L 904,696.6 L 900,697.2 L 896,696.6 L 892,694.8 L 888,692.3 L 884,689.2 L 880,686.2 L 876,683.8 L 872,682.2 L 868,682.0 L 864,683.0 L 860,685.2 L 856,688.3 L 852,691.7 L 848,695.0 L 844,697.5 L 840,698.9 L 836,698.8 L 832,697.3 L 828,694.5 L 824,691.0 L 820,687.1 L 816,683.7 L 812,681.2 L 808,680.1 L 804,680.6 L 800,682.6 L 796,685.9 L 792,690.0 L 788,694.2 L 784,697.7 L 780,700.1 L 776,700.9 L 772,699.9 L 768,697.3 L 764,693.4 L 760,688.8 L 756,684.4 L 752,680.8 L 748,678.6 L 744,678.3 L 740,679.8 L 736,683.1 L 732,687.5 L 728,692.5 L 724,697.1 L 720,700.7 L 716,702.5 L 712,702.4 L 708,700.2 L 704,696.3 L 700,691.3 L 696,686.0 L 692,681.3 L 688,677.9 L 684,676.4 L 680,677.1 L 676,679.9 L 672,684.5" fill="none" stroke="#D4342A" stroke-width="3.5" marker-end="url(#arrowRedS)"/>
+  <path d="M 1040,707.0 L 1036,708.2 L 1032,709.3 L 1028,710.1 L 1024,710.5 L 1020,710.2 L 1016,709.4 L 1012,708.1 L 1008,706.6 L 1004,705.0 L 1000,703.7 L 996,702.8 L 992,702.6 L 988,703.1 L 984,704.3 L 980,706.0 L 976,708.0 L 972,709.9 L 968,711.4 L 964,712.2 L 960,712.2 L 956,711.4 L 952,709.7 L 948,707.6 L 944,705.2 L 940,703.1 L 936,701.5 L 932,700.8 L 928,701.0 L 924,702.3 L 920,704.4 L 916,707.0 L 912,709.7 L 908,712.0 L 904,713.6 L 900,714.2 L 896,713.6 L 892,711.8 L 888,709.3 L 884,706.2 L 880,703.2 L 876,700.8 L 872,699.2 L 868,699.0 L 864,700.0 L 860,702.2 L 856,705.3 L 852,708.7 L 848,712.0 L 844,714.5 L 840,715.9 L 836,715.8 L 832,714.3 L 828,711.5 L 824,708.0 L 820,704.1 L 816,700.7 L 812,698.2 L 808,697.1 L 804,697.6 L 800,699.6 L 796,702.9 L 792,707.0 L 788,711.2 L 784,714.7 L 780,717.1 L 776,717.9 L 772,716.9 L 768,714.3 L 764,710.4 L 760,705.8 L 756,701.4 L 752,697.8 L 748,695.6 L 744,695.3 L 740,696.8 L 736,700.1 L 732,704.5 L 728,709.5 L 724,714.1 L 720,717.7 L 716,719.5 L 712,719.4 L 708,717.2 L 704,713.3 L 700,708.3 L 696,703.0 L 692,698.3 L 688,694.9 L 684,693.4 L 680,694.1 L 676,696.9 L 672,701.5" fill="none" stroke="#D4342A" stroke-width="3.5" marker-end="url(#arrowRedS)"/>
+  <path d="M 1040,724.0 L 1036,725.2 L 1032,726.3 L 1028,727.1 L 1024,727.5 L 1020,727.2 L 1016,726.4 L 1012,725.1 L 1008,723.6 L 1004,722.0 L 1000,720.7 L 996,719.8 L 992,719.6 L 988,720.1 L 984,721.3 L 980,723.0 L 976,725.0 L 972,726.9 L 968,728.4 L 964,729.2 L 960,729.2 L 956,728.4 L 952,726.7 L 948,724.6 L 944,722.2 L 940,720.1 L 936,718.5 L 932,717.8 L 928,718.0 L 924,719.3 L 920,721.4 L 916,724.0 L 912,726.7 L 908,729.0 L 904,730.6 L 900,731.2 L 896,730.6 L 892,728.8 L 888,726.3 L 884,723.2 L 880,720.2 L 876,717.8 L 872,716.2 L 868,716.0 L 864,717.0 L 860,719.2 L 856,722.3 L 852,725.7 L 848,729.0 L 844,731.5 L 840,732.9 L 836,732.8 L 832,731.3 L 828,728.5 L 824,725.0 L 820,721.1 L 816,717.7 L 812,715.2 L 808,714.1 L 804,714.6 L 800,716.6 L 796,719.9 L 792,724.0 L 788,728.2 L 784,731.7 L 780,734.1 L 776,734.9 L 772,733.9 L 768,731.3 L 764,727.4 L 760,722.8 L 756,718.4 L 752,714.8 L 748,712.6 L 744,712.3 L 740,713.8 L 736,717.1 L 732,721.5 L 728,726.5 L 724,731.1 L 720,734.7 L 716,736.5 L 712,736.4 L 708,734.2 L 704,730.3 L 700,725.3 L 696,720.0 L 692,715.3 L 688,711.9 L 684,710.4 L 680,711.1 L 676,713.9 L 672,718.5" fill="none" stroke="#D4342A" stroke-width="3.5" marker-end="url(#arrowRedS)"/>
+  <g id="carRear" transform="translate(520,690)">
+    <rect x="-140" y="-38" width="16" height="76" rx="2" fill="#343A7A"/>
+    <rect x="-124" y="-8" width="10" height="16" fill="#191B1F"/>
+    <rect x="-108" y="30" width="48" height="26" rx="5" fill="#191B1F"/>
+    <rect x="-108" y="-56" width="48" height="26" rx="5" fill="#191B1F"/>
+    <rect x="52" y="30" width="42" height="22" rx="5" fill="#191B1F"/>
+    <rect x="52" y="-52" width="42" height="22" rx="5" fill="#191B1F"/>
+    <path d="M -118,-17 L 40,-17 L 114,-6 L 114,6 L 40,17 L -118,17 Z" fill="#343A7A"/>
+    <rect x="-70" y="-30" width="96" height="60" rx="14" fill="#343A7A"/>
+    <rect x="-116" y="-3" width="226" height="6" fill="#DCC796"/>
+    <ellipse cx="-8" cy="0" rx="22" ry="11" fill="#191B1F"/>
+    <circle cx="-8" cy="0" r="8" fill="#F6F5F2"/>
+    <rect x="116" y="-46" width="14" height="92" rx="2" fill="#343A7A"/>
+  </g>
+  <g id="carFront" transform="translate(1180,690)">
+    <rect x="-140" y="-38" width="16" height="76" rx="2" fill="#8F9299"/>
+    <rect x="-124" y="-8" width="10" height="16" fill="#191B1F"/>
+    <rect x="-108" y="30" width="48" height="26" rx="5" fill="#191B1F"/>
+    <rect x="-108" y="-56" width="48" height="26" rx="5" fill="#191B1F"/>
+    <rect x="52" y="30" width="42" height="22" rx="5" fill="#191B1F"/>
+    <rect x="52" y="-52" width="42" height="22" rx="5" fill="#191B1F"/>
+    <path d="M -118,-17 L 40,-17 L 114,-6 L 114,6 L 40,17 L -118,17 Z" fill="#8F9299"/>
+    <rect x="-70" y="-30" width="96" height="60" rx="14" fill="#8F9299"/>
+    <rect x="-116" y="-3" width="226" height="6" fill="#E6E3DC"/>
+    <ellipse cx="-8" cy="0" rx="22" ry="11" fill="#191B1F"/>
+    <circle cx="-8" cy="0" r="8" fill="#F6F5F2"/>
+    <rect x="116" y="-46" width="14" height="92" rx="2" fill="#8F9299"/>
+  </g>
+  <text x="520" y="614" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#191B1F" text-anchor="middle">後ろのマシン</text>
+  <text x="1180" y="614" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#191B1F" text-anchor="middle">前のマシン</text>
+  <text x="520" y="780" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="20" font-weight="700" fill="#191B1F" text-anchor="middle">押しつける力が減りやすい</text>
+  <text x="856" y="780" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#D4342A" text-anchor="middle">前のマシンが残す乱れた空気（後流）</text>
+  <text x="1496" y="780" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="20" font-weight="400" fill="#5A5D64" text-anchor="end">前のマシンには、きれいな空気</text>
+  <text x="1496" y="512" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="20" font-weight="400" fill="#5A5D64" text-anchor="end">進行方向</text>
+  <line x1="1376" y1="526" x2="1496" y2="526" stroke="#D4342A" stroke-width="4" marker-end="url(#arrowRed)"/>
+  <text x="88" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">F1のことば、あいうえお ／ 第10回「く」　クリーンエア</text>
+  <text x="1512" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="15" font-weight="400" fill="#5A5D64" text-anchor="end">※ 架空の模式図です。空気の流れは単純にしてあります。</text>
+</svg>
