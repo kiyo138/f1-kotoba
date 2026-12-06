@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">タイムが落ちて、戻ってくる</title>
+  <desc id="desc">走り続けるにつれてラップタイムが変化する様子を表した概念グラフ。横軸は走り続けた時間、縦軸は速さ。最初は速く、グレイニングが出るとじわじわ遅くなり、ささくれが削れ落ちるとしばらくして速さが戻る。ただし最初の速さまでは戻らないこともある。</desc>
+
+  <!-- 第12回 解説図（lap）1600 x 880。概念図。目盛り数値は振らない。 -->
+  <rect x="0" y="0" width="1600" height="880" fill="#F6F5F2"/>
+  <text x="88" y="88" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="42" font-weight="700" fill="#191B1F">タイムが落ちて、戻ってくる</text>
+  <line x1="88" y1="118" x2="248" y2="118" stroke="#D4342A" stroke-width="5"/>
+  <text x="88" y="158" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">長く走り続けたときのラップタイムの変化を表した概念図です。</text>
+  <rect x="540" y="280" width="280" height="440" fill="#D4342A" fill-opacity="0.12"/>
+  <rect x="960" y="280" width="240" height="440" fill="#5A5D64" fill-opacity="0.12"/>
+  <line x1="540" y1="280" x2="540" y2="720" stroke="#D4342A" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="820" y1="280" x2="820" y2="720" stroke="#D4342A" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="960" y1="280" x2="960" y2="720" stroke="#5A5D64" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="1200" y1="280" x2="1200" y2="720" stroke="#5A5D64" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="680" y="232" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#D4342A" text-anchor="middle">じわじわ落ちる</text>
+  <text x="680" y="266" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64" text-anchor="middle">（ささくれが出てくる）</text>
+  <text x="1080" y="232" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#191B1F" text-anchor="middle">しばらくして戻る</text>
+  <text x="1080" y="266" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64" text-anchor="middle">（でこぼこが削れ落ちる）</text>
+  <line x1="200" y1="300" x2="1398" y2="300" stroke="#5A5D64" stroke-width="2" stroke-dasharray="4 6"/>
+  <text x="240" y="284" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">最初の速さ</text>
+  <line x1="200" y1="720" x2="200" y2="242" stroke="#191B1F" stroke-width="3"/>
+  <path d="M 200,220 L 191,244 L 209,244 Z" fill="#191B1F"/>
+  <text x="218" y="240" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F">速さ（上ほど速い）</text>
+  <line x1="200" y1="720" x2="1398" y2="720" stroke="#191B1F" stroke-width="3"/>
+  <path d="M 1420,720 L 1396,711 L 1396,729 Z" fill="#191B1F"/>
+  <text x="200" y="764" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F">走りはじめ</text>
+  <text x="1420" y="764" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F" text-anchor="end">走り続ける</text>
+  <text x="810" y="804" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="middle">走り続けた時間（周回）</text>
+  <path d="M 230,300 C 400,296 480,300 600,380 C 700,446 760,470 860,470 C 980,470 1040,400 1130,370 C 1220,342 1300,350 1370,350" fill="none" stroke="#191B1F" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="1300.0" cy="349.0" r="6" fill="#191B1F"/>
+  <line x1="1300.0" y1="357.0" x2="1300.0" y2="600" stroke="#191B1F" stroke-width="2.5"/>
+  <text x="1440" y="626" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F" text-anchor="end">元の速さまでは</text>
+  <text x="1440" y="658" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="700" fill="#191B1F" text-anchor="end">戻らないこともある</text>
+  <text x="88" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">F1のことば、あいうえお ／ 第12回「ぐ」　グレイニング</text>
+  <text x="1512" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="15" font-weight="400" fill="#5A5D64" text-anchor="end">※ 架空の概念図です。タイムの落ち方や戻り方は、コースやタイヤの種類などで変わります。</text>
+</svg>

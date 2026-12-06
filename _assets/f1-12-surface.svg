@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 880" width="1600" height="880" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">表面のささくれと、内側のふくれ</title>
+  <desc id="desc">タイヤのゴムの断面を3つ並べた比較図。左は表面がなめらかで路面に広くふれる通常の状態。中央のグレイニングは表面にでこぼこができ、ちぎれたゴムがこびりつく。右のブリスターはゴムの内側に空洞ができてふくれる。対処は、グレイニングは温める方向、ブリスターは冷やす方向。</desc>
+
+  <!-- 第12回 解説図（surface）1600 x 880。影・filter 不使用。数値は振らない。 -->
+  <rect x="0" y="0" width="1600" height="880" fill="#F6F5F2"/>
+  <text x="88" y="88" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="42" font-weight="700" fill="#191B1F">表面のささくれと、内側のふくれ</text>
+  <line x1="88" y1="118" x2="248" y2="118" stroke="#D4342A" stroke-width="5"/>
+  <text x="88" y="158" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">タイヤのゴムを横から切った断面の模式図です。下が路面です。</text>
+  <text x="100" y="250" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="36" font-weight="700" fill="#191B1F">ふつう</text>
+  <text x="100" y="290" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">ゴムが路面になじんでいる</text>
+  <rect x="100" y="360" width="440" height="180" fill="#D9D6CF" stroke="#191B1F" stroke-width="3"/>
+  <text x="116" y="396" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">タイヤのゴム</text>
+  <rect x="100" y="540" width="440" height="40" fill="#5A5D64"/>
+  <text x="116" y="568" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">路面</text>
+  <text x="100" y="700" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F">広くふれて、しっかりつかむ</text>
+  <text x="580" y="250" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="36" font-weight="700" fill="#D4342A">グレイニング</text>
+  <text x="580" y="290" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">ゴムの「表面」が荒れる</text>
+  <path d="M 580,360 L 1020,360 L 1020,516 L 998,540 L 976,514 L 954,540 L 932,514 L 910,540 L 888,514 L 866,540 L 844,514 L 822,540 L 800,514 L 778,540 L 756,514 L 734,540 L 712,514 L 690,540 L 668,514 L 646,540 L 624,514 L 602,540 L 580,514 Z" fill="#D9D6CF" stroke="#191B1F" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="712" cy="526" r="9" fill="#A9A59B" stroke="#191B1F" stroke-width="2"/>
+  <circle cx="888" cy="526" r="9" fill="#A9A59B" stroke="#191B1F" stroke-width="2"/>
+  <text x="596" y="396" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">タイヤのゴム</text>
+  <rect x="580" y="540" width="440" height="40" fill="#5A5D64"/>
+  <text x="596" y="568" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">路面</text>
+  <text x="580" y="700" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#D4342A">ちぎれたゴムがこびりつく</text>
+  <line x1="712" y1="660" x2="712" y2="536" stroke="#D4342A" stroke-width="2.5"/>
+  <circle cx="712" cy="526" r="4" fill="#D4342A"/>
+  <text x="580" y="750" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#D4342A">対処の向き：温める</text>
+  <text x="1060" y="250" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="36" font-weight="700" fill="#D4342A">ブリスター</text>
+  <text x="1060" y="290" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="24" font-weight="400" fill="#5A5D64">ゴムの「内部」が熱くなりすぎる</text>
+  <rect x="1060" y="360" width="440" height="180" fill="#D9D6CF" stroke="#191B1F" stroke-width="3"/>
+  <ellipse cx="1280" cy="470" rx="72" ry="26" fill="#F6F5F2" stroke="#D4342A" stroke-width="3"/>
+  <ellipse cx="1410" cy="452" rx="30" ry="14" fill="#F6F5F2" stroke="#D4342A" stroke-width="3"/>
+  <ellipse cx="1150" cy="456" rx="26" ry="12" fill="#F6F5F2" stroke="#D4342A" stroke-width="3"/>
+  <text x="1076" y="396" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">タイヤのゴム</text>
+  <rect x="1060" y="540" width="440" height="40" fill="#5A5D64"/>
+  <text x="1076" y="568" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">路面</text>
+  <text x="1060" y="700" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#D4342A">内側からふくれてはがれる</text>
+  <line x1="1280" y1="660" x2="1280" y2="470" stroke="#D4342A" stroke-width="2.5"/>
+  <circle cx="1280" cy="470" r="4" fill="#D4342A"/>
+  <text x="1060" y="750" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#D4342A">対処の向き：冷やす</text>
+  <text x="88" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="22" font-weight="400" fill="#5A5D64">F1のことば、あいうえお ／ 第12回「ぐ」　グレイニング</text>
+  <text x="1512" y="848" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="15" font-weight="400" fill="#5A5D64" text-anchor="end">※ 架空の模式図です。実際のタイヤの形や大きさとは異なります。</text>
+</svg>
