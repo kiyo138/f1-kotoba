@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 780" width="1600" height="780" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">ゴムが乗るのは、おもに走る線の上</title>
+  <desc id="desc">緩いカーブの路面を真上から見た模式図。クルマが走る線にはゴムが乗って黒っぽい帯になり、グリップが上がる。線の外側にはマーブルと呼ばれるゴムのかすがたまり、グリップが落ちやすい。</desc>
+
+  <!-- 第13回 解説図（line）1600 x 780。架空の緩いカーブ。影・filter 不使用。数値は振らない。 -->
+  <defs>
+    <path id="m1" d="M -9,1 L -4,-5 L 5,-4 L 9,2 L 2,5 L -6,5 Z" fill="#191B1F"/>
+    <path id="m2" d="M -6,-2 L 0,-5 L 7,0 L 3,5 L -5,3 Z" fill="#191B1F"/>
+  </defs>
+  <rect x="0" y="0" width="1600" height="780" fill="#F6F5F2"/>
+
+  <!-- 路面（縁取り、地の順）。左右は画面の外へ続く -->
+  <path d="M -60,600 Q 800,200 1660,600" fill="none" stroke="#5A5D64" stroke-width="252" stroke-linecap="square"/>
+  <path d="M -60,600 Q 800,200 1660,600" fill="none" stroke="#C9C7C0" stroke-width="240" stroke-linecap="square"/>
+
+  <!-- 走る線：ゴムが乗った帯（外側から入り、内側に寄り、外側へ出る） -->
+  <path d="M -60,508 Q 800,432 1660,508" fill="none" stroke="#2E3034" stroke-opacity="0.35" stroke-width="92" stroke-linecap="square"/>
+  <path d="M -60,508 Q 800,432 1660,508" fill="none" stroke="#2E3034" stroke-width="70" stroke-linecap="square"/>
+
+  <!-- 進む向き -->
+  <line x1="330" y1="481" x2="412" y2="478" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M 434,477 L 410,466 L 411,490 Z" fill="#FFFFFF"/>
+  <line x1="1166" y1="477" x2="1248" y2="480" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M 1270,481 L 1247,468 L 1246,492 Z" fill="#FFFFFF"/>
+
+  <!-- ゴムのかす（マーブル）：帯の外側の路面の上 -->
+  <g id="marbles">
+    <use href="#m1" xlink:href="#m1" transform="translate(330,418)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(372,398)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(408,416) rotate(30)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(440,376)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(468,402) rotate(-20)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(502,414) rotate(40)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(530,372)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(556,396)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(592,410) rotate(15)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(616,350)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(640,384) rotate(-35)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(676,406)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(706,364) rotate(25)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(732,394)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(764,408) rotate(-30)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(780,340)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(800,376) rotate(-15)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(836,402) rotate(20)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(866,358)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(892,388) rotate(50)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(924,408)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(946,364) rotate(-25)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(968,394)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(1000,376) scale(1.6)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(1026,408) rotate(20)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(1052,366) rotate(35)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(1078,396)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(1112,412)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(1136,374) rotate(-40)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(1164,402) rotate(10)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(1206,390)"/>
+    <use href="#m1" xlink:href="#m1" transform="translate(1238,416) rotate(-20)"/>
+    <use href="#m2" xlink:href="#m2" transform="translate(1276,408)"/>
+  </g>
+
+  <!-- 見出し -->
+  <text x="88" y="88" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="42" font-weight="700" fill="#191B1F">ゴムが乗るのは、おもに走る線の上</text>
+  <line x1="88" y1="118" x2="248" y2="118" stroke="#D4342A" stroke-width="5"/>
+  <text x="88" y="160" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#5A5D64">緩いカーブを真上から見た模式図です。矢印は進む向きです。</text>
+
+  <!-- 線の外のラベル -->
+  <text x="820" y="196" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#D4342A">線の外：ゴムのかすがたまり、グリップが落ちやすい</text>
+  <text x="820" y="234" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#5A5D64">ゴムのかすは「マーブル」と呼ばれる</text>
+  <line x1="1000" y1="248" x2="1000" y2="376" stroke="#D4342A" stroke-width="3"/>
+  <circle cx="1000" cy="376" r="5" fill="#D4342A"/>
+
+  <!-- 走る線のラベル -->
+  <text x="800" y="640" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="28" font-weight="700" fill="#191B1F" text-anchor="middle">走る線：ゴムが乗ってグリップが上がる</text>
+  <line x1="700" y1="606" x2="700" y2="476" stroke="#191B1F" stroke-width="3"/>
+  <circle cx="700" cy="472" r="7" fill="#FFFFFF" stroke="#191B1F" stroke-width="3"/>
+
+  <text x="1450" y="602" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="middle">路面</text>
+
+  <!-- フッタ -->
+  <text x="88" y="744" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#5A5D64">F1のことば、あいうえお ／ 第13回「ぐ」グリーン</text>
+  <text x="1512" y="744" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#5A5D64" text-anchor="end">※ 架空の模式図です。</text>
+</svg>

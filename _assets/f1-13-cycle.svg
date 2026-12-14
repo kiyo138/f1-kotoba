@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="1600" height="760" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">グリーンは、雨で戻ることがある</title>
+  <desc id="desc">路面の断面を3コマ並べた手順の図。グリーンはゴムがほとんどない路面。走行を重ねるとゴムが乗る。雨が降るとゴムが流されることがあり、グリーンに近い状態に戻ることがある。</desc>
+
+  <!-- 第13回 解説図（cycle）1600 x 760。影・filter 不使用。数値は振らない。
+       コマは幅420・高さ230。左端は 88 / 590 / 1092。路面の谷は y=430、山は y=408。
+       ゴムは路面の絵の後ろに敷き、路面のでこぼこで下側を隠している。 -->
+  <rect x="0" y="0" width="1600" height="760" fill="#F6F5F2"/>
+
+  <!-- 見出し -->
+  <text x="88" y="88" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="42" font-weight="700" fill="#191B1F">グリーンは、雨で戻ることがある</text>
+  <line x1="88" y1="118" x2="248" y2="118" stroke="#D4342A" stroke-width="5"/>
+  <text x="88" y="160" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#5A5D64">路面を横から切った断面の模式図です。黒い部分がゴムです。</text>
+
+  <!-- コマ1：グリーン -->
+  <text x="88" y="228" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="34" font-weight="700" fill="#D4342A">グリーン</text>
+  <text x="88" y="268" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#191B1F">ゴムがほとんどない</text>
+  <rect x="88" y="290" width="420" height="230" fill="#FFFFFF"/>
+  <path d="M 88,520 L 88,430 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 L 508,520 Z" fill="#C9C7C0" stroke="#5A5D64" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="88" y="290" width="420" height="230" fill="none" stroke="#5A5D64" stroke-width="2"/>
+  <text x="298" y="488" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="middle">路面</text>
+
+  <!-- 矢印 1から2 -->
+  <line x1="520" y1="405" x2="558" y2="405" stroke="#191B1F" stroke-width="6"/>
+  <path d="M 580,405 L 556,391 L 556,419 Z" fill="#191B1F"/>
+
+  <!-- コマ2：走行を重ねる -->
+  <text x="590" y="228" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="34" font-weight="700" fill="#191B1F">走行を重ねる</text>
+  <text x="590" y="268" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#191B1F">ゴムが乗る</text>
+  <rect x="590" y="290" width="420" height="230" fill="#FFFFFF"/>
+  <circle cx="680" cy="346" r="48" fill="#5A5D64" stroke="#191B1F" stroke-width="3"/>
+  <circle cx="680" cy="346" r="22" fill="#D9D6CF"/>
+  <rect x="590" y="395" width="420" height="36" fill="#191B1F"/>
+  <path d="M 590,520 L 590,430 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 L 1010,520 Z" fill="#C9C7C0" stroke="#5A5D64" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="590" y="290" width="420" height="230" fill="none" stroke="#5A5D64" stroke-width="2"/>
+  <text x="742" y="346" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#191B1F">タイヤ</text>
+  <text x="950" y="346" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#D4342A" text-anchor="middle">ゴム</text>
+  <line x1="950" y1="358" x2="950" y2="406" stroke="#D4342A" stroke-width="3"/>
+  <circle cx="950" cy="406" r="5" fill="#D4342A"/>
+  <text x="800" y="488" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="middle">路面</text>
+
+  <!-- 矢印 2から3 -->
+  <line x1="1022" y1="405" x2="1060" y2="405" stroke="#191B1F" stroke-width="6"/>
+  <path d="M 1082,405 L 1058,391 L 1058,419 Z" fill="#191B1F"/>
+
+  <!-- コマ3：雨が降る -->
+  <text x="1092" y="228" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="34" font-weight="700" fill="#191B1F">雨が降る</text>
+  <text x="1092" y="268" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#191B1F">ゴムが流されることがある</text>
+  <rect x="1092" y="290" width="420" height="230" fill="#FFFFFF"/>
+  <!-- 雨粒 -->
+  <g stroke="#5A5D64" stroke-width="3" stroke-linecap="round">
+    <line x1="1130" y1="306" x2="1122" y2="330"/>
+    <line x1="1182" y1="318" x2="1174" y2="342"/>
+    <line x1="1234" y1="304" x2="1226" y2="328"/>
+    <line x1="1286" y1="320" x2="1278" y2="344"/>
+    <line x1="1338" y1="306" x2="1330" y2="330"/>
+    <line x1="1390" y1="318" x2="1382" y2="342"/>
+    <line x1="1442" y1="304" x2="1434" y2="328"/>
+    <line x1="1492" y1="320" x2="1484" y2="344"/>
+    <line x1="1152" y1="352" x2="1144" y2="376"/>
+    <line x1="1468" y1="354" x2="1460" y2="378"/>
+  </g>
+  <!-- 水の膜 -->
+  <rect x="1092" y="390" width="420" height="41" fill="#5A5D64" fill-opacity="0.22"/>
+  <!-- 谷に残ったゴム -->
+  <rect x="1132" y="414" width="40" height="17" fill="#191B1F"/>
+  <rect x="1312" y="414" width="40" height="17" fill="#191B1F"/>
+  <!-- 流されるゴム -->
+  <ellipse cx="1216" cy="400" rx="12" ry="5" fill="#191B1F"/>
+  <ellipse cx="1292" cy="399" rx="9" ry="4.5" fill="#191B1F"/>
+  <ellipse cx="1396" cy="400" rx="11" ry="5" fill="#191B1F"/>
+  <ellipse cx="1462" cy="399" rx="8" ry="4.5" fill="#191B1F"/>
+  <path d="M 1092,520 L 1092,430 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 q 30,-44 60,0 L 1512,520 Z" fill="#C9C7C0" stroke="#5A5D64" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="1092" y="290" width="420" height="230" fill="none" stroke="#5A5D64" stroke-width="2"/>
+  <!-- 流れる向き -->
+  <line x1="1236" y1="370" x2="1346" y2="370" stroke="#191B1F" stroke-width="4"/>
+  <path d="M 1366,370 L 1344,360 L 1344,380 Z" fill="#191B1F"/>
+  <text x="1302" y="488" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="700" fill="#191B1F" text-anchor="middle">路面</text>
+
+  <!-- 3コマ目から1コマ目へ戻る矢印（必ず戻るとは限らないので点線） -->
+  <path d="M 1302,532 L 1302,580 Q 1302,596 1286,596 L 314,596 Q 298,596 298,580 L 298,556" fill="none" stroke="#D4342A" stroke-width="5" stroke-dasharray="16 10"/>
+  <path d="M 298,530 L 284,558 L 312,558 Z" fill="#D4342A"/>
+  <text x="800" y="646" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="30" font-weight="700" fill="#D4342A" text-anchor="middle">グリーンに近い状態に戻ることがある</text>
+
+  <!-- フッタ -->
+  <text x="88" y="724" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#5A5D64">F1のことば、あいうえお ／ 第13回「ぐ」グリーン</text>
+  <text x="1512" y="724" font-family="'Yu Gothic','Meiryo',sans-serif" font-size="26" font-weight="400" fill="#5A5D64" text-anchor="end">※ 架空の模式図です。</text>
+</svg>
